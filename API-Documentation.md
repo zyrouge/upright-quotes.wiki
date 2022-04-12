@@ -10,7 +10,30 @@
 
 - Method: `GET`
 - Path: `/meta.json`
-- Success Response:
+- Success Response: [`IMeta`](#IMeta)
+
+## Get Quote as JSON
+
+- Method: `GET`
+- Path: `/quotes/{index-of-quote}.json`
+- Success Response: [`IQuote`](#IQuote)
+
+## Get Quote as Image (png)
+
+- Method: `GET`
+- Path: `/quotes/{index-of-quote}.png`
+- Success Response: `Image`
+
+## Get All Quotes as JSON
+
+- Method: `GET`
+- Path: `/quotes/all.json`
+- Success Response: [`IQuote[]`](#IQuote[])
+
+# Schemas
+
+## IMeta
+
 ```jsonc
 {
     "size": "number", // Total size of quotes
@@ -18,11 +41,8 @@
 }
 ```
 
-## Get Quote as JSON
+## IQuote
 
-- Method: `GET`
-- Path: `/quotes/{index-of-quote}.json`
-- Success Response:
 ```jsonc
 {
     "quote": "string",
@@ -34,8 +54,6 @@
 }
 ```
 
-## Get Quote as Image (png)
+## IQuote[]
 
-- Method: `GET`
-- Path: `/quotes/{index-of-quote}.png`
-- Success Response: `Image`
+Array of [`IQuote`](#IQuote)s.
