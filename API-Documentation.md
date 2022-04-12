@@ -10,13 +10,13 @@
 
 - Method: `GET`
 - Path: `/meta.json`
-- Success Response: [`IMeta`](#IMeta)
+- Success Response: [`IMeta`](#imeta)
 
 ## Get Quote as JSON
 
 - Method: `GET`
 - Path: `/quotes/{index-of-quote}.json`
-- Success Response: [`IQuote`](#IQuote)
+- Success Response: [`IQuote`](#iquote)
 
 ## Get Quote as Image (png)
 
@@ -28,7 +28,7 @@
 
 - Method: `GET`
 - Path: `/quotes/all.json`
-- Success Response: [`IQuote[]`](#IQuote[])
+- Success Response: [`IQuote[]`](#iquote-1)
 
 # Schemas
 
