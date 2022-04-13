@@ -15,13 +15,17 @@
 ## Get Quote as JSON
 
 - Method: `GET`
-- Path: `/quotes/{index-of-quote}.json`
+- Path: `/quotes/{index}.json`
+- Parameters:
+    - `index`: Index of the quote.
 - Success Response: [`IQuote`](#iquote)
 
 ## Get Quote as Image (png)
 
 - Method: `GET`
-- Path: `/quotes/{index-of-quote}.png`
+- Path: `/quotes/{index}.png`
+- Parameters:
+    - `index`: Index of the quote.
 - Success Response: `Image`
 
 ## Get All Quotes as JSON
