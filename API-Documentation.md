@@ -28,32 +28,29 @@
 
 - Method: `GET`
 - Path: `/quotes/all.json`
-- Success Response: [`IQuote[]`](#iquote-1)
+- Success Response: [`IQuote[]`](#iquote)
 
 # Schemas
 
 ## IMeta
 
-```jsonc
+```
 {
-    "size": "number", // Total size of quotes
-    "generatedAt": "number" // Milliseconds from epoch
+    size: number, // Total size of quotes
+    generatedAt: number, // Milliseconds from epoch
 }
 ```
 
 ## IQuote
 
-```jsonc
+```
 {
-    "quote": "string",
-    "author": "string",
-    "color": {
-        "primary": "string", // Hex code (eg. #000000)
-        "contrast": "string" // Hex code (eg. #ffffff)
+    index: number,
+    quote: string,
+    author: string,
+    color: {
+        primary: string, // Hex code (eg. #000000)
+        contrast: string // Hex code (eg. #ffffff)
     }
 }
 ```
-
-## IQuote[]
-
-Array of [`IQuote`](#IQuote)s.
