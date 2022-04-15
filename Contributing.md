@@ -2,19 +2,21 @@
 
 ## Prerequisites
 
-> Note: You need [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/) to do this.
-
 1. You need [Git](https://git-scm.org/) and a [GitHub Account](https://github.com/) installed for this.
 
-2. Clone this [repository](https://github.com/zyrouge/upright-quotes).
+2. Fork this [repository](https://github.com/zyrouge/upright-quotes).
+
+3. Clone your forked repository.
 
 ```bash
-git clone https://github.com/zyrouge/upright-quotes.git
+git clone https://github.com/<your-github-username>/upright-quotes.git
 ```
 
-3. Use any methods below.
+4. Use any methods below.
 
-## By editing `quotes.json`
+5. Open a pull request. If you don't know how to do this, check out [this](https://opensource.com/article/19/7/create-pull-request-github) article.
+
+## Method 1: By editing `quotes.json`
 
 1. Go to `backend/data` directory.
 
@@ -22,7 +24,9 @@ git clone https://github.com/zyrouge/upright-quotes.git
 
 3. Add your own quote. Check out more about json [here](https://www.json.org/json-en.html).
 
-## Using the in-built `add-quote` command
+## Method 2: Using the in-built `add-quote` command
+
+> Note: You need [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/) to do this.
 
 1. Install the dependencies.
 
