@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-1. You need [Git](https://git-scm.org/) and a [GitHub Account](https://github.com/) installed for this.
+1. You need [Git](https://git-scm.org/) installed with a [GitHub Account](https://github.com/) for this.
 
 2. Fork this [repository](https://github.com/zyrouge/upright-quotes).
 
