@@ -38,3 +38,7 @@ yarn add-quote
 ```
 
 3. Fill in the details.
+
+# Modifying the backend or frontend code
+
+This can be done by the traditional method of installing dependencies, modifying code, testing it and opening a pull request.
