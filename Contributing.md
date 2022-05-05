@@ -24,9 +24,9 @@ git clone https://github.com/<your-github-username>/upright-quotes.git
 
 3. Add your own quote. Check out more about json [here](https://www.json.org/json-en.html).
 
-## Method 2: Using the in-built `add-quote` command
+## Method 2: Using the `uq.bat` file's `push` command
 
-> Note: You need [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/) to do this.
+> Note: You still need [Node.js](https://nodejs.org/) and [Yarn](https://yarnpkg.com/) to do the `add` command.
 
 1. Install the dependencies.
 
@@ -35,10 +35,10 @@ cd backend        # Go to backend folder
 yarn              # Install dependencies
 ```
 
-2. Run `add-quote` command.
+2. Run `add` command.
 
 ```bash
-yarn add-quote
+uq add
 ```
 
 3. Fill in the details.
